@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Myra's World</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="home.css">
+
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="home-nav">
+
+    <div class="logo">
+      Myra's World
+    </div>
+
+    <ul>
+      <li><a href="aboutme.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="achievements.html">Achievements</a></li>
+      <li><a href="family.html">Family</a></li>
+      <li><a href="friends.html">Friends</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- HOME SECTION -->
+  <section class="home" id="home">
+
+    <div class="left">
+
+      <h1>
+        personal website,
+        <br>
+        <span>digital memories.</span>
+      </h1>
+
+      <p>
+        Welcome to Myra’s World — a personal website filled with creativity.
+      </p>
+
+      <a href="aboutme.html" class="btn">
+        Explore More
+      </a>
+
+    </div>
+
+    <div class="right">
+
+      <div class="background-stripes"></div>
+
+      <div class="photo photo1">
+        <img src="images/polaroid.jpeg" alt="polaroid">
+      </div>
+
+      <div class="photo photo2">
+         <img src="images/me4.jpeg" alt="myself1">
+      </div>
+
+      <div class="photo photo3">
+        <img src="images/me1.jpeg" alt="myself2">
+      </div>
+
+      <div class="star">✦</div>
+      <div class="heart">♡</div>
+      <div class="flower">✿</div>
+
+    </div>
+
+  </section>
+
+  <!-- EMPTY SECTIONS -->
+  <section id="aboutme"></section>
+  <section id="education"></section>
+  <section id="achievements"></section>
+  <section id="family"></section>
+  <section id="friends"></section>
+  <section id="hobbies"></section>
+  <section id="gallery"></section>
+
+  <!-- YOUR ORIGINAL FOOTER (UNCHANGED) -->
+  <footer>
+
+    <p>
+      © 2026 Myra's World | Recommended Browser: Google Chrome |
+      Resolution: 1920x1080 | Last Updated: May 2026
+    </p>
+
+  </footer>
+
+<audio id="bgMusic" loop>
+  <source src="audio/bgmusic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const bgMusic = document.getElementById("bgMusic");
+
+function startMusic() {
+  bgMusic.volume = 0.4;
+
+  bgMusic.play().catch((err) => {
+    console.log("Autoplay blocked until interaction:", err);
+  });
+
+  // remove triggers after first successful attempt
+  window.removeEventListener("scroll", startMusic);
+  window.removeEventListener("mousemove", startMusic);
+  window.removeEventListener("touchstart", startMusic);
+}
+
+// trigger on any small user movement
+window.addEventListener("scroll", startMusic, { once: true });
+window.addEventListener("mousemove", startMusic, { once: true });
+window.addEventListener("touchstart", startMusic, { once: true });
+
+</script>
+
+</body>
+
+</html>

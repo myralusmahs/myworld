@@ -1,0 +1,1911 @@
+/* ========================= */
+/* ABOUT ME PAGE  */
+/* ========================= */
+
+.about-section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:120px 5% 80px;
+
+    /* VERTICAL STRIPES */
+    background:repeating-linear-gradient(
+        to right,
+        #7b2d43 0px,
+        #7b2d43 60px,
+        #b8d7e8 60px,
+        #b8d7e8 120px
+    );
+}
+
+
+
+/* ========================= */
+/* CENTER PAPER (TICKET)     */
+/* ========================= */
+
+.about-wrapper{
+    width:900px;
+    background:#f8f4ec; /* cream paper */
+    border:2px solid #7b2d43; /* fine burgundy border */
+    padding:35px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+
+    position:relative;
+
+    /* soft shadow for paper effect */
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* optional ticket perforation effect */
+.about-wrapper::before,
+.about-wrapper::after{
+    content:"";
+    position:absolute;
+    top:0;
+    width:20px;
+    height:100%;
+    background:repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 8px,
+        #f8f4ec 8px,
+        #f8f4ec 16px
+    );
+}
+
+.about-wrapper::before{
+    left:-10px;
+}
+
+.about-wrapper::after{
+    right:-10px;
+}
+
+/* ========================= */
+/* LEFT TEXT SECTION         */
+/* ========================= */
+
+.about-left h2{
+    font-size:90px;  /* bigger */
+    color:#7b2d43;
+    margin-bottom:20px;
+
+    font-family:'Great Vibes', cursive;
+    font-weight:normal;
+}
+
+/* PARAGRAPH */
+.about-left p{
+    font-size:15px;
+    line-height:1.8;
+    color:#555;
+
+    border-left:3px solid #7b2d43;
+    padding-left:15px;
+    margin-top:10px;
+}
+
+/* ========================= */
+/* RIGHT IMAGE (POLAROID)    */
+/* ========================= */
+
+.about-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* POLAROID FRAME */
+.photo-frame{
+    background:white;
+    padding:12px 12px 40px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    transform:rotate(-3deg);
+}
+
+/* IMAGE INSIDE POLAROID */
+.photo-frame img{
+    width:280px;
+    height:350px;
+    object-fit:cover;
+}
+
+/* BUTTON */
+.learn-btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#b8d7e8;
+    color:#7b2d43;
+    padding:10px 25px;
+    text-decoration:none;
+    border:1px solid #7b2d43;
+    transition:0.3s;
+}
+
+.learn-btn:hover{
+    background:#7b2d43;
+    color:white;
+}
+
+.reach-section{
+    min-height:100vh;
+    background:#f8f4ec;
+    padding:80px 5%;
+    position:relative;
+}
+
+/* Pastel blue stripes */
+.reach-section::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:120px;
+
+    background:repeating-linear-gradient(
+        to right,
+        #b8d7e8 0px,
+        #b8d7e8 20px,
+        transparent 20px,
+        transparent 40px
+    );
+}
+
+.reach-container{
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+}
+
+/* ========================= */
+/* REACH ME SECTION */
+/* ========================= */
+
+.reach-section{
+    min-height:100vh;
+    background:#f8f4ec;
+    padding:80px 5%;
+    position:relative;
+}
+
+/* BURGUNDY + PASTEL BLUE STRIPES */
+.reach-section::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:120px;
+
+    background:repeating-linear-gradient(
+        to right,
+        #7b2d43 0px,
+        #7b2d43 20px,
+        #b8d7e8 20px,
+        #b8d7e8 40px
+    );
+}
+
+.reach-container{
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+}
+
+/* Main title */
+.reach-container h2{
+    font-size:70px;
+    color:#7b2d43;
+    margin-bottom:60px;
+    font-family:'Great Vibes', cursive;
+    font-weight:normal;
+    position:relative;
+}
+
+/* Decorative burgundy lines */
+.reach-container h2::before,
+.reach-container h2::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    width:500px;
+    height:3px;
+    background:#7b2d43;
+}
+
+.reach-container h2::before{
+    top:-25px;
+}
+
+.reach-container h2::after{
+    bottom:-15px;
+}
+
+.contact-cards{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.contact-card{
+    width:250px;
+    background:white;
+    border:2px solid #7b2d43;
+    padding:15px;
+    box-shadow:0 8px 20px rgba(123,45,67,0.15);
+    transition:0.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-5px);
+}
+
+.contact-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border:2px solid #b8d7e8;
+}
+
+.contact-card h3{
+    margin-top:15px;
+    color:#7b2d43;
+    font-size:24px;
+}
+
+.contact-card p{
+    color:#555;
+    margin-top:10px;
+    line-height:1.6;
+}
+
+.contact-card a{
+text-decoration;
+color:#7b2d43;
+font-weight:500;
+}
+
+
+/* ========================= */
+/* EDUCATION PAGE */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+}
+
+
+/* ========================= */
+/* NAVIGATION */
+/* ========================= */
+
+nav {
+    position: relative;
+    margin: 0;
+    padding: 20px 5%;
+}
+
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+/* ========================= */
+/* EDUCATION SECTION */
+/* ========================= */
+
+.education-section{
+    min-height:100vh;
+    padding:80px 10%;
+
+    background:repeating-linear-gradient(
+        to right,
+        #7b2d43 0px,
+        #7b2d43 60px,
+        #b8d7e8 60px,
+        #b8d7e8 120px
+    );
+}
+
+/* ========================= */
+/* PAGE TITLE */
+/* ========================= */
+
+.education-section h1{
+    text-align:center;
+    font-size:85px;
+    color:#000;
+    font-family:'Great Vibes', cursive;
+    font-weight:normal;
+    margin-bottom:60px;
+}
+
+/* ========================= */
+/* TIMELINE PAPER */
+/* ========================= */
+
+.timeline{
+    position:relative;
+    max-width:1100px;
+    margin:auto;
+    background:#f8f4ec;
+    padding:60px;
+    border:2px solid #7b2d43;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:120px;
+    bottom:120px;
+    width:3px;
+    background:#7b2d43;
+    transform:translateX(-50%);
+}
+
+/* ========================= */
+/* TIMELINE ITEMS */
+/* ========================= */
+
+.timeline-item{
+    width:50%;
+    position:relative;
+    margin-bottom:100px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.timeline-item:last-child{
+    margin-bottom:0;
+}
+
+.timeline-item.left{
+    left:0;
+    padding-right:80px;
+}
+
+.timeline-item.right{
+    left:50%;
+    padding-left:80px;
+}
+
+/* ========================= */
+/* POLAROID PHOTO */
+/* ========================= */
+
+.polaroid{
+    background:white;
+    display:inline-block;
+    padding:10px 10px 30px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    margin-bottom:25px;
+}
+
+.timeline-item.left .polaroid{
+    transform:rotate(-3deg);
+}
+
+.timeline-item.right .polaroid{
+    transform:rotate(3deg);
+}
+
+.polaroid img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    display:block;
+}
+
+/* ========================= */
+/* TEXT */
+/* ========================= */
+
+.timeline-content{
+    text-align:center;
+    width:100%;
+}
+
+.timeline-content h2{
+    color:#7b2d43;
+    font-size:40px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.timeline-content h3{
+    color:#333;
+    font-size:55px;
+    font-family:'Great Vibes', cursive;
+    font-weight:normal;
+    margin-bottom:20px;
+}
+
+.timeline-content p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+    max-width:320px;
+    margin:auto;
+}
+
+/* ========================= */
+/* QUOTE SECTION */
+/* ========================= */
+
+.education-quote{
+    padding:80px 20px;
+    text-align:center;
+
+    background:repeating-linear-gradient(
+        to right,
+        #7b2d43 0px,
+        #7b2d43 60px,
+        #b8d7e8 60px,
+        #b8d7e8 120px
+    );
+}
+
+.education-quote p{
+    font-size:45px;
+    color:#f5f1e6;
+    font-family:"Playfair Display", serif;
+}
+
+.education-quote span{
+    display:block;
+    margin-top:15px;
+    color:#000;
+    font-size:18px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:900px){
+
+.timeline{
+    padding:40px 25px;
+}
+
+.timeline::before{
+    left:25px;
+}
+
+.timeline-item{
+    width:100%;
+    left:0 !important;
+    padding-left:70px !important;
+    padding-right:0 !important;
+    margin-bottom:70px;
+}
+
+.polaroid img{
+    width:180px;
+    height:180px;
+}
+
+.education-section h1{
+    font-size:60px;
+}
+
+.timeline-content h2{
+    font-size:32px;
+}
+
+.timeline-content h3{
+    font-size:45px;
+}
+
+}
+/* ========================= */
+/* ACHIEVEMENTS PAGE */
+/* ========================= */
+
+.achievement-section{
+    min-height:220vh;
+    padding:140px 5% 120px;
+    position:relative;
+    overflow:hidden;
+
+    background:#f8f4ee;
+}
+
+/* TOP STRIPE */
+
+.achievement-section::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:70px;
+
+    background:
+    repeating-linear-gradient(
+        to right,
+        #8b1e3f 0px,
+        #8b1e3f 35px,
+        #c7dff2 35px,
+        #c7dff2 70px
+    );
+}
+
+/* BOTTOM STRIPE */
+
+.achievement-section::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:120px;
+
+    background:
+    repeating-linear-gradient(
+        to right,
+        #8b1e3f 0px,
+        #8b1e3f 25px,
+        #c7dff2 25px,
+        #c7dff2 50px
+    );
+}
+
+/* TITLE */
+
+.achievement-section h1{
+    text-align:center;
+    font-size:55px;
+    color:#8b1e3f;
+    margin-bottom:70px;
+    font-family:'Great Vibes', cursive;
+    position:relative;
+    z-index:2;
+}
+
+/* CONTAINER */
+
+.achievement-container{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:40px;
+    flex-wrap:wrap;
+    position:relative;
+    z-index:2;
+}
+
+/* CARDS */
+
+.achievement-card{
+    width:260px;
+    background:#fffdf8;
+    border:2px solid #b7cfe3;
+
+    padding:18px;
+    text-align:center;
+
+    transition:0.4s ease;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.achievement-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+
+.achievement-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+
+    border:2px solid #b7cfe3;
+    margin-bottom:15px;
+}
+
+/* YEAR */
+
+.achievement-card h2{
+    font-size:28px;
+    color:#8b1e3f;
+    margin-bottom:8px;
+}
+
+/* TITLE */
+
+.achievement-card h3{
+    font-size:20px;
+    color:#5a7090;
+    margin-bottom:12px;
+}
+
+/* DESCRIPTION */
+
+.achievement-card p{
+    font-size:14px;
+    color:#666;
+    line-height:1.6;
+}
+
+/* DOODLES */
+
+.doodle{
+    position:absolute;
+    font-size:45px;
+    opacity:0.18;
+    z-index:1;
+}
+
+.hat{
+    top:140px;
+    left:5%;
+}
+
+.book{
+    bottom:220px;
+    right:8%;
+}
+
+.pen{
+    top:300px;
+    right:12%;
+}
+
+/* FOOTER */
+
+footer{
+    background:#8b1e3f;
+    color:#f8f4ee;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .achievement-section h1{
+        font-size:42px;
+    }
+
+    .achievement-container{
+        gap:25px;
+    }
+
+    .achievement-card{
+        width:300px;
+    }
+}
+
+@media(max-width:600px){
+
+    .achievement-section{
+        padding:120px 20px 80px;
+    }
+
+    .achievement-section h1{
+        font-size:36px;
+    }
+
+    .achievement-card{
+        width:100%;
+        max-width:320px;
+    }
+}
+
+/* ========================= */
+/* MACBOOK VIDEO SECTION */
+/* ========================= */
+
+.macbook-section{
+    margin-top:120px;
+    text-align:center;
+    position:relative;
+    z-index:2;
+}
+
+.macbook-section h2{
+    font-family:'Great Vibes', cursive;
+    font-size:50px;
+    color:#8b1e3f;
+    margin-bottom:40px;
+}
+
+.macbook{
+    width:750px;
+    margin:0 auto;
+}
+
+/* SCREEN */
+
+.screen{
+    background:#6d1833;
+    padding:18px;
+    border-radius:18px 18px 8px 8px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* CAMERA */
+
+.camera{
+    width:10px;
+    height:10px;
+    background:#444;
+    border-radius:50%;
+    margin:0 auto 10px;
+}
+
+/* VIDEO */
+
+.screen video{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:10px;
+    display:block;
+}
+
+/* MACBOOK BASE */
+
+.base{
+    width:810px;
+    height:22px;
+    background:linear-gradient(to bottom,#dcdcdc,#bfbfbf);
+    margin-left:-30px;
+    border-radius:0 0 25px 25px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .macbook{
+        width:90%;
+    }
+
+    .screen video{
+        height:auto;
+    }
+
+    .base{
+        width:100%;
+        margin-left:0;
+    }
+}
+
+
+/* ========================= */
+/* FAMILY PAGE */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f4ee;
+    overflow-x: hidden;
+}
+
+/* ========================= */
+/* FAMILY SECTION */
+/* ========================= */
+
+.family-section{
+    min-height:150vh;
+    padding:140px 5% 100px;
+    position:relative;
+    overflow:hidden;
+    background:#f8f4ee;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* ========================= */
+/* TOP STRIPES (ACHIEVEMENT STYLE) */
+/* ========================= */
+
+.family-section::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:70px;
+
+    background: repeating-linear-gradient(
+        to right,
+        #8b1e3f 0px,
+        #8b1e3f 35px,
+        #c7dff2 35px,
+        #c7dff2 70px
+    );
+}
+
+/* ========================= */
+/* BOTTOM STRIPES (ACHIEVEMENT STYLE) */
+/* ========================= */
+
+.family-section::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:120px;
+
+    background: repeating-linear-gradient(
+        to right,
+        #8b1e3f 0px,
+        #8b1e3f 25px,
+        #c7dff2 25px,
+        #c7dff2 50px
+    );
+}
+
+/* keep content above stripes */
+.family-section h1,
+.family-container{
+    position:relative;
+    z-index:2;
+}
+
+/* ========================= */
+/* TITLE */
+/* ========================= */
+
+.family-section h1{
+    text-align:center;
+    font-size:55px;
+    color:#8b1e3f;
+    margin-bottom:70px;
+    font-family:'Great Vibes', cursive;
+}
+
+/* ========================= */
+/* CONTAINER (CENTER FIX) */
+/* ========================= */
+
+.family-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:60vh;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+/* ========================= */
+/* POLAROID CARD */
+/* ========================= */
+
+.polaroid{
+    width:320px;
+    background:white;
+    padding:15px 15px 60px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+
+    transform:rotate(-3deg);
+    transition:0.3s ease;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* hover effect */
+.polaroid:hover{
+    transform:rotate(0deg) scale(1.05);
+}
+
+/* image */
+.polaroid img{
+    width:100%;
+    display:block;
+    border-radius:5px;
+}
+
+/* name text */
+.polaroid p{
+    text-align:center;
+    margin-top:18px;
+    font-family:'Dancing Script', cursive;
+    font-size:28px;
+    color:#8b1e3f;
+}
+
+/* ========================= */
+/* TABLE STYLE */
+/* ========================= */
+
+.family-table{
+    border-collapse:collapse;
+    width:700px;
+    background:white;
+    box-shadow:0 8px 25px rgba(0,0,0,0.10);
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.family-table th{
+    background:#8b1e3f;
+    color:white;
+    padding:15px;
+    font-weight:500;
+    font-size:16px;
+}
+
+.family-table td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+}
+
+.family-table tr:nth-child(even){
+    background:#fafafa;
+}
+
+.family-table tr:hover{
+    background:#f3e7dd;
+    transition:0.3s ease;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px){
+
+    .family-section h1{
+        font-size:35px;
+    }
+
+    .family-table{
+        width:100%;
+    }
+
+    .polaroid{
+        width:260px;
+    }
+}
+
+/* ========================= */
+/* FRIENDS PAGE */
+/* ========================= */
+
+.friends-section{
+    min-height:220vh;
+    padding:140px 5% 120px;
+    position:relative;
+    background:#f8f4ee;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* ========================= */
+/* TOP STRIPES */
+/* ========================= */
+
+.friends-section::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:70px;
+
+    background:repeating-linear-gradient(
+        to right,
+        #8b1e3f 0px,
+        #8b1e3f 35px,
+        #c7dff2 35px,
+        #c7dff2 70px
+    );
+}
+
+/* ========================= */
+/* BOTTOM STRIPES */
+/* ========================= */
+
+.friends-section::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:120px;
+
+    background:repeating-linear-gradient(
+        to right,
+        #8b1e3f 0px,
+        #8b1e3f 25px,
+        #c7dff2 25px,
+        #c7dff2 50px
+    );
+}
+
+/* ========================= */
+/* TITLE */
+/* ========================= */
+
+.friends-section h1{
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+    font-size:55px;
+    color:#8b1e3f;
+    margin-bottom:70px;
+
+    font-family:'Great Vibes', cursive;
+}
+
+.family-quote,
+.friends-quote{
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+    font-size:18px;
+    color:#8b1e3f;
+    font-style:italic;
+
+    margin-bottom:60px;
+
+    font-family:'Poppins', sans-serif;
+}
+
+/* ========================= */
+/* CONTAINER */
+/* ========================= */
+
+.friends-container{
+    position:relative;
+    z-index:2;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:50px;
+
+    width:100%;
+    max-width:1300px;
+}
+
+/* ========================= */
+/* FRIENDS TABLE */
+/* ========================= */
+
+.friends-table{
+    border-collapse:collapse;
+    width:700px;
+    background:white;
+    box-shadow:0 8px 25px rgba(0,0,0,0.10);
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.friends-table th{
+    background:#8b1e3f;
+    color:white;
+    padding:15px;
+    font-weight:500;
+    font-size:16px;
+}
+
+.friends-table td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+}
+
+.friends-table tr:nth-child(even){
+    background:#fafafa;
+}
+
+.friends-table tr:hover{
+    background:#f3e7dd;
+    transition:0.3s ease;
+}
+
+.friends-table img{
+    width:80px;
+    height:80px;
+    object-fit:cover;
+    border-radius:10px;
+    display:block;
+    margin:auto;
+}
+
+/* ========================= */
+/* POLAROID CARD */
+/* ========================= */
+
+.friends-polaroid{
+    width:320px;
+    background:white;
+    padding:15px 15px 60px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+
+    /* slightly tilted look */
+    transform:rotate(-3deg);
+    transition:0.3s ease;
+
+    /* layout */
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    flex-shrink:0;
+
+    /* THIS is what makes it sit lower */
+    margin-top:60px;
+}
+
+/* hover effect */
+.friends-polaroid:hover{
+    transform:rotate(0deg) scale(1.05);
+}
+
+/* image inside polaroid */
+.friends-polaroid img{
+    width:100%;
+    display:block;
+    border-radius:5px;
+    object-fit:cover;
+}
+
+/* caption text */
+.friends-polaroid p{
+    text-align:center;
+    margin-top:18px;
+    font-family:'Dancing Script', cursive;
+    font-size:28px;
+    color:#8b1e3f;
+}
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    background:#8b1e3f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+
+/* ========================= */
+/* FRIENDS VIDEO SECTION */
+/* ========================= */
+
+.friends-video-section{
+    width:100%;
+    text-align:center;
+    margin-top:120px;
+    position:relative;
+    z-index:2;
+}
+
+.friends-video-section h2{
+    font-family:'Great Vibes', cursive;
+    font-size:50px;
+    color:#8b1e3f;
+    margin-bottom:40px;
+}
+
+/* ========================= */
+/* MACBOOK */
+/* ========================= */
+
+.macbook{
+    width:750px;
+    margin:0 auto;
+}
+
+/* SCREEN */
+
+.screen{
+    background:#6d1833;
+    padding:18px;
+    border-radius:18px 18px 8px 8px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* CAMERA */
+
+.camera{
+    width:10px;
+    height:10px;
+    background:#444;
+    border-radius:50%;
+    margin:0 auto 10px;
+}
+
+/* VIDEO */
+
+.screen video{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:10px;
+    display:block;
+}
+
+/* MACBOOK BASE */
+
+.base{
+    width:810px;
+    height:22px;
+    background:linear-gradient(to bottom,#dcdcdc,#bfbfbf);
+    margin-left:-30px;
+    border-radius:0 0 25px 25px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:1100px){
+
+    .friends-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .friends-table{
+        width:100%;
+        max-width:700px;
+    }
+
+    .friends-polaroid{
+        width:300px;
+        margin-top:20px;
+    }
+}
+
+@media(max-width:900px){
+
+    .macbook{
+        width:90%;
+    }
+
+    .screen video{
+        height:auto;
+    }
+
+    .base{
+        width:100%;
+        margin-left:0;
+    }
+}
+
+@media(max-width:768px){
+
+    .friends-section h1{
+        font-size:42px;
+    }
+
+    .friends-quote{
+        font-size:16px;
+        padding:0 20px;
+    }
+
+    .friends-table th,
+    .friends-table td{
+        padding:10px;
+        font-size:14px;
+    }
+
+    .friends-table img{
+        width:65px;
+        height:65px;
+    }
+
+    .friends-polaroid{
+        width:260px;
+    }
+
+    .friends-polaroid p{
+        font-size:22px;
+    }
+
+    .friends-video-section h2{
+        font-size:40px;
+    }
+}
+
+/* ========================= */
+/* BACK TO TOP BUTTON */
+/* ========================= */
+#topBtn{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 60px;
+    height: 60px;
+
+    background: #f8f4ee;
+    border: 3px solid #b8d7e8;
+    border-radius: 50%;
+
+    color: #8b1e3f !important;
+    font-size: 28px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+
+    z-index: 999;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ========================= */
+/* HOBBIES PAGE */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f8f4ee;
+    overflow-x:hidden;
+}
+
+/* ========================= */
+/* BANNER */
+/* ========================= */
+
+.hobby-banner{
+    width:100%;
+    height:350px;
+    overflow:hidden;
+}
+
+.hobby-banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* ========================= */
+/* NAVIGATION */
+/* ========================= */
+
+nav{
+    background:#f8f4ee; /* cream */
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 5%;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-family:'Great Vibes', cursive;
+    font-size:42px;
+    color:#7b2d43; /* burgundy */
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#7b2d43; /* burgundy */
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#b8d7e8; /* pastel blue */
+}
+
+/* ========================= */
+/* HOBBIES SECTION */
+/* ========================= */
+
+.hobbies-section{
+    min-height:100vh;
+    padding:60px 5% 100px;
+
+    background:repeating-linear-gradient(
+        to right,
+        #7b2d43 0px,
+        #7b2d43 60px,
+        #b8d7e8 60px,
+        #b8d7e8 120px
+    );
+}
+
+/* ========================= */
+/* TITLE */
+/* ========================= */
+
+.section-title{
+    text-align:center;
+    font-size:65px;
+    color:white;
+    margin-bottom:50px;
+    font-family:'Great Vibes', cursive;
+}
+
+/* ========================= */
+/* HOBBY GRID */
+/* ========================= */
+
+.hobby-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:25px;
+    margin-bottom:80px;
+}
+
+.hobby-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    border:3px solid #b8d7e8;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s ease;
+}
+
+.hobby-card:hover{
+    transform:translateY(-8px);
+}
+
+.hobby-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.hobby-card h3{
+    text-align:center;
+    padding:15px;
+    color:#7b2d43;
+}
+
+/* ========================= */
+/* WRAP SECTION */
+/* ========================= */
+
+.wrap-section{
+    background:white;
+    width:90%;
+    margin:80px auto;
+    border-left:8px solid #7b2d43;
+    border-radius:25px;
+    padding:40px;
+
+    display:flex;
+    align-items:center;
+    gap:40px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.wrap-section img{
+    width:350px;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.wrap-text{
+    flex:1;
+}
+
+.wrap-text h2{
+    color:#7b2d43;
+    font-size:50px;
+    margin-bottom:20px;
+    font-family:'Great Vibes', cursive;
+}
+
+.wrap-text p{
+    color:#555;
+    line-height:1.9;
+    margin-bottom:15px;
+}
+
+/* ========================= */
+/* SECOND WRAP SECTION */
+/* ========================= */
+
+.reverse{
+    flex-direction:row-reverse;
+    background:#eef6fb;
+    border-left:none;
+    border-right:8px solid #7b2d43;
+}
+
+/* ========================= */
+/* HOBBY QUOTE */
+/* ========================= */
+
+.hobby-quote{
+    padding:120px 20px;
+    text-align:center;
+    background:transparent;
+}
+
+.hobby-quote p{
+    font-size:38px;
+    font-family:"Playfair Display", serif;
+    font-weight:600;
+    color:#f8f4ee;
+
+    max-width:1000px;
+    margin:0 auto;
+    line-height:1.2;
+
+    background:none;
+    padding:0;
+    border-radius:0;
+    box-shadow:none;
+
+    text-shadow:2px 2px 8px rgba(0,0,0,0.25);
+}
+
+.hobby-quote span{
+    display:block;
+    margin-top:20px;
+
+    font-size:20px;
+    color:#f8f4ee;
+
+    font-family:'Poppins', sans-serif;
+    font-weight:500;
+}
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    background:#7b2d43;
+    text-align:center;
+    padding:25px;
+}
+
+footer p{
+    color:white;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:1200px){
+    .hobby-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:900px){
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hobby-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .wrap-section{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .reverse{
+        flex-direction:column;
+    }
+
+    .wrap-section img{
+        width:100%;
+        max-width:350px;
+        height:auto;
+    }
+}
+
+@media(max-width:600px){
+    .hobby-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-title{
+        font-size:50px;
+    }
+
+    .wrap-text h2{
+        font-size:40px;
+    }
+
+    .hobby-promise h2{
+        font-size:40px;
+    }
+}
+/* ========================= */
+/* GALLERY PAGE */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f8f4ee;
+    overflow-x:hidden;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+nav{
+    position:relative;
+    width:100%;
+    background:#f8f4ee;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 5%;
+
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    z-index:9999;
+}
+
+.logo{
+    font-family:'Great Vibes', cursive;
+    font-size:42px;
+    color:#7b2d43;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#7b2d43;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#b8d7e8;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+.gallery-header{
+    text-align:center;
+    padding:60px 20px;
+
+    background:repeating-linear-gradient(to right,
+        #7b2d43 0px,
+        #7b2d43 70px,
+        #b8d7e8 70px,
+        #b8d7e8 140px
+    );
+}
+
+.gallery-header h1{
+    font-family:'Great Vibes', cursive;
+    font-size:75px;
+    color:white;
+}
+
+/* ========================= */
+/* SLIDER ROW */
+/* ========================= */
+
+.slider-row{
+    width:100%;
+    overflow:hidden;
+    padding:20px 0;
+
+    background:repeating-linear-gradient(
+        to right,
+        #7b2d43 0px,
+        #7b2d43 70px,
+        #b8d7e8 70px,
+        #b8d7e8 140px
+    );
+}
+
+/* ========================= */
+/* SLIDER TRACK */
+/* ========================= */
+
+.slider-track{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    width:max-content;
+
+    animation:slideLeft 50s linear infinite;
+}
+
+.slider-track.reverse{
+    animation:slideRight 50s linear infinite;
+}
+
+.slider-track:hover{
+    animation-play-state:paused;
+}
+
+/* ========================= */
+/* IMAGES */
+/* ========================= */
+
+.slider-track img{
+    display:block;
+
+    width:320px;
+    height:430px;
+
+    object-fit:cover;   /* forces all images to same size */
+
+    border-radius:20px;
+    border:4px solid white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+
+    transition:transform 0.4s ease;
+
+    flex-shrink:0;
+}
+
+.slider-track img:hover{
+    transform:scale(1.05);
+}
+
+/* ========================= */
+/* ANIMATION */
+/* ========================= */
+
+@keyframes slideLeft{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        transform:translateX(-50%);
+    }
+    to{
+        transform:translateX(0);
+    }
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.footer{
+    background:#7b2d43;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media (max-width:900px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .gallery-header h1{
+        font-size:60px;
+    }
+
+    .slider-track img{
+        width:220px;
+        height:300px;
+    }
+}
+
+@media (max-width:600px){
+
+    .gallery-header h1{
+        font-size:45px;
+    }
+
+    .slider-track img{
+        width:170px;
+        height:230px;
+    }
+}
+
+/* ========================= */
+/* GALLERY QUOTE */
+/* ========================= */
+.gallery-quote{
+    padding:80px 20px;
+    text-align:center;
+    background:transparent;
+}

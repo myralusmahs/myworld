@@ -1,0 +1,318 @@
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body{
+    margin:0;
+    padding:0;
+    background:#f8f3ea;
+    font-family:'Poppins', sans-serif;
+    overflow-x:hidden;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+nav.home-nav{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 70px;
+
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+
+    z-index:9999;
+
+    background:#f8f3ea;
+}
+
+/* Left cream side */
+.home-nav::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:50%;
+    height:100%;
+    background:#f8f3ea;
+    z-index:-1;
+}
+
+/* Right striped side */
+.home-nav::after{
+    content:"";
+    position:absolute;
+    top:0;
+    right:0;
+    width:50%;
+    height:100%;
+
+    background:repeating-linear-gradient(
+        to right,
+        #6d1f32 0px,
+        #6d1f32 70px,
+        #9bb7d4 70px,
+        #9bb7d4 140px
+    );
+
+    z-index:-1;
+}
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+.home-nav .logo{
+    font-family:'Dancing Script', cursive;
+    font-size:35px;
+    color:#6d1f32;
+    font-weight:bold;
+}
+
+/* NAV LINKS */
+nav ul{
+    display:flex;
+    gap:50px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:#000;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#9bb7d4;
+}
+
+/* ========================= */
+/* HOME SECTION */
+/* ========================= */
+
+.home{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+}
+
+/* LEFT SIDE */
+.left{
+    width:50%;
+    padding:180px 80px;
+    background:#f8f3ea;
+}
+
+.left h1{
+    font-size:65px;
+    line-height:1.1;
+    color:#6d1f32;
+    font-family:'Playfair Display', serif;
+    margin-bottom:20px;
+}
+
+.left span{
+    color:#9bb7d4;
+    font-family:'Dancing Script', cursive;
+}
+
+.left p{
+    width:80%;
+    font-size:17px;
+    color:#555;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:16px 35px;
+    border-radius:40px;
+    background:#6d1f32;
+    color:white;
+    font-size:16px;
+    text-decoration:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#9bb7d4;
+    color:#6d1f32;
+}
+
+/* ========================= */
+/* RIGHT SIDE FIXED LAYERS */
+/* ========================= */
+
+.right{
+    width:50%;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:1;
+}
+
+/* STRIPES (BACKGROUND LAYER) */
+.background-stripes{
+    position:absolute;
+    width:100%;
+    height:100%;
+    z-index:0;
+
+    background:
+    repeating-linear-gradient(
+        to right,
+        #6d1f32 0px,
+        #6d1f32 70px,
+        #9bb7d4 70px,
+        #9bb7d4 140px
+    );
+}
+
+/* POLAROIDS */
+.photo{
+    position:absolute;
+    background:black;
+    padding:12px 12px 45px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    transition:0.4s;
+
+    z-index:2;
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.photo:hover{
+    transform:scale(1.05) rotate(0deg);
+}
+
+.photo1{
+    width:230px;
+    height:300px;
+    top:130px;
+    left:80px;
+    transform:rotate(-8deg);
+}
+
+.photo2{
+    width:220px;
+    height:260px;
+    top:80px;
+    right:90px;
+    transform:rotate(8deg);
+}
+
+.photo3{
+    width:240px;
+    height:320px;
+    bottom:80px;
+    right:160px;
+    transform:rotate(-5deg);
+}
+
+/* ICONS */
+.star,
+.heart,
+.flower{
+    position:absolute;
+    color:#f8f3ea;
+    font-size:80px;
+    z-index:3;
+}
+
+.star{
+    bottom:120px;
+    left:100px;
+}
+
+.heart{
+    top:140px;
+    right:60px;
+}
+
+.flower{
+    bottom:70px;
+    right:60px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#f8f3ea;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:1000px){
+
+    .home{
+        flex-direction:column;
+    }
+
+    .left,
+    .right{
+        width:100%;
+    }
+
+    .left{
+        padding:150px 40px 60px;
+    }
+
+    .left h1{
+        font-size:48px;
+    }
+
+    .left p{
+        width:100%;
+    }
+
+    .right{
+        height:700px;
+    }
+
+    nav{
+        padding:20px 30px;
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+}
+
+
+
+

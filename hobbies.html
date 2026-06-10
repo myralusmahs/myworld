@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies | Myra's World</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+ <!-- BANNER -->
+
+    <div class="hobby-banner">
+        <img src="images/banner.png" alt="My Hobbies Banner">
+    </div>
+ 
+    <!-- NAVIGATION -->
+
+    <nav>
+        <div class="logo">Myra's World</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="friends.html">Friends</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+    </nav>
+
+
+
+    <!-- HOBBIES SECTION -->
+
+    <section class="hobbies-section">
+
+        <div class="hobbies-container">
+
+            <h2 class="section-title">Things I Enjoy</h2>
+
+            <!-- HOBBY GRID -->
+
+            <div class="hobby-grid">
+
+                <div class="hobby-card">
+                    <img src="images/cafe.jpg" alt="cafe">
+                    <h3>cafe hunting</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/trip.jpeg" alt="trip">
+                    <h3>trip with friends</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/badminton.jpg" alt="bad">
+                    <h3>badminton</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/tennis.jpeg" alt="tennis">
+                    <h3>tennis</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/2000s.jpg" alt="Travel">
+                    <h3>beinge-watching 2000s rom-com</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/shopping.jpeg" alt="shopping">
+                    <h3>shopping</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/doom.jpg" alt="scrolling">
+                    <h3>doom scrolling</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/bedrot.jpeg" alt="bed rot ">
+                    <h3>bed rotting</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/skate.jpg" alt="skate">
+                    <h3>ice skating</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <img src="images/vinyl.jpg" alt="music">
+                    <h3>listening to music</h3>
+                </div>
+
+            </div>
+
+            <!-- WRAP SECTION 1 -->
+
+            <div class="wrap-section">
+
+                <img src="images/tennis2.jpeg" alt="tennia and bad">
+
+                <div class="wrap-text">
+
+                    <h2>Badminton & Tennis </h2>
+<p>
+    Playing badminton and tennis are among my favourite hobbies.
+    Badminton helps me stay active and improves my reflexes, while tennis
+    helps me build focus, strength, and coordination.
+</p>
+
+<p>
+    Whether I am practicing my serves or enjoying a friendly match,
+    these sports keep me energetic, healthy, and motivated in my daily life.
+</p>
+
+                </div>
+
+            </div>
+
+            <!-- WRAP SECTION 2 -->
+
+            <div class="wrap-section reverse">
+
+                <img src="images/romcom.jpg" alt="">
+
+                <div class="wrap-text">
+
+                    <h2>Beinge-watching 2000s rom-com novies</h2>
+
+<p>
+    Binge-watching 2000s rom-com movies is one of my favourite things to do.
+    I love the cozy, nostalgic feeling of those stories, full of simple romance,
+    soft moments, and heartfelt connections.
+</p>
+
+<p>
+    I enjoy watching how love is portrayed in those films — the unexpected meetings,
+    the slow build-ups, and the happy endings. It makes me wish for a love story
+    like that in real life, something genuine, sweet, and a little bit cinematic.
+</p>
+
+                </div>
+
+            </div>
+
+<!-- QUOTE -->
+
+<section class="hobby-quote">
+
+    <p>
+         "Hobbies help me relax, express my creativity, and escape into little worlds
+        that feel warm, comforting, and full of meaning."
+    </p>
+
+    <span>— My Personal Thoughts</span>
+
+</section>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 Myra's World | Recommended Browser: Google Chrome |
+Resolution: 1920×1080 | Last Updated: May 2026
+    </footer>
+
+<button id="topBtn" onclick="goTop()">▲</button>
+
+<script>
+function goTop(){
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+</script>
+
+
+<audio id="bgMusic" loop>
+  <source src="audio/bgmusic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const bgMusic = document.getElementById("bgMusic");
+function startMusic() {
+  bgMusic.volume = 0.4;
+
+  bgMusic.play().catch(() => {});
+
+  window.removeEventListener("scroll", startMusic);
+  window.removeEventListener("mousemove", startMusic);
+  window.removeEventListener("touchstart", startMusic);
+}
+
+window.addEventListener("scroll", startMusic, { once: true });
+window.addEventListener("mousemove", startMusic, { once: true });
+window.addEventListener("touchstart", startMusic, { once: true });
+
+document.addEventListener("play", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.pause();
+  }
+}, true);
+
+document.addEventListener("pause", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.play().catch(() => {});
+  }
+}, true);
+
+document.addEventListener("ended", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.play().catch(() => {});
+  }
+}, true);
+
+</script>
+
+
+</body>
+
+</html>

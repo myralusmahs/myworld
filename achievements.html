@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Achievements - Myra's World</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:wght@600&family=Dancing+Script:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">Myra's World</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="friends.html">Friends</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+</nav>
+
+<!-- ACHIEVEMENTS SECTION -->
+<section class="achievement-section">
+
+    <!-- DOODLES -->
+    <div class="doodle hat">🎓</div>
+    <div class="doodle book">📚</div>
+    <div class="doodle pen">✏️</div>
+
+    <h1>My Achievements</h1>
+
+    <div class="achievement-container">
+
+  <div class="achievement-card">
+            <img src="images/publicspeaking.png" alt="achievement1">
+            <h2>2025</h2>
+            <h3>Participant in Public Speaking</h3>
+            <p>Participating in Public Speaking in semester 2, demonstarting communication and presentation skills.</p>
+        </div>
+
+        <div class="achievement-card">
+            <img src="images/spm.png" alt="achievement2">
+            <h2>2023</h2>
+            <h3>SPM Graduate</h3>
+            <p>Successfully completed SPM examination with flying color</p>
+        </div>
+
+        <div class="achievement-card">
+            <img src="images/deanlist.png" alt="">
+            <h2>2024</h2>
+            <h3>Dean's List </h3>
+            <p>consistently achiving 3.8 pointer every sem.</p>
+        </div>
+
+        <div class="achievement-card">
+            <img src="images/voluteer.png" alt="achievement4">
+            <h2>2025</h2>
+            <h3>Volunteer in Komander Kesasteriaan Endurance Challenge</h3>
+            <p>Volunteering in Komander Kesasteriaan Endurance Challenge by assisting in event coordination and supporting activities for 3 days during sem break.</p>
+        </div>
+
+       
+    </div>
+
+<!-- MACBOOK VIDEO SECTION -->
+
+<div class="macbook-section">
+
+    <h2>Achievement Highlights</h2>
+
+    <div class="macbook">
+
+        <div class="screen">
+
+            <div class="camera"></div>
+
+            <video controls>
+                <source src="video/kkecvideo.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+        </div>
+
+        <div class="base"></div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 Myra's World | Recommended Browser: Google Chrome |
+Resolution: 1920x1080 | Last Updated: May 2026
+</p>
+
+</footer>
+
+<button id="topBtn" onclick="goTop()">▲</button>
+
+<script>
+function goTop(){
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+</script>
+
+
+<audio id="bgMusic" loop>
+  <source src="audio/bgmusic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const bgMusic = document.getElementById("bgMusic");
+function startMusic() {
+  bgMusic.volume = 0.4;
+
+  bgMusic.play().catch(() => {});
+
+  window.removeEventListener("scroll", startMusic);
+  window.removeEventListener("mousemove", startMusic);
+  window.removeEventListener("touchstart", startMusic);
+}
+
+window.addEventListener("scroll", startMusic, { once: true });
+window.addEventListener("mousemove", startMusic, { once: true });
+window.addEventListener("touchstart", startMusic, { once: true });
+
+
+
+document.addEventListener("play", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.pause();
+  }
+}, true);
+
+document.addEventListener("pause", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.play().catch(() => {});
+  }
+}, true);
+
+document.addEventListener("ended", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.play().catch(() => {});
+  }
+}, true);
+
+</script>
+
+</body>
+</html>

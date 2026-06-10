@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Friends - Myra's World</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:wght@600&family=Dancing+Script:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">Myra's World</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="friends.html">Friends</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+</nav>
+
+<!-- FRIENDS SECTION -->
+<section class="friends-section">
+
+    <h1>Partner in Crime</h1>
+
+<p class="friends-quote">
+    Creating memories, causing mischief, and making every moment count.
+</p>
+
+    <div class="friends-container">
+
+        <!-- FRIENDS TABLE -->
+        <table class="friends-table">
+
+            <tr>
+                <th colspan="3">Friends Information</th>
+            </tr>
+
+            <tr>
+                
+                <th>Name</th>
+                <th>Age</th>
+                <th>Description</th>
+            </tr>
+
+            <tr>
+               
+                <td>Hidayah</td>
+                <td>22</td>
+                <td>A kind-hearted friend who always brings comfort and positivity..</td>
+            </tr>
+
+            <tr>
+               
+                <td>Mary</td>
+                <td>22</td>
+                <td>A cheerful person whose smile brightens every room.</td>
+            </tr>
+
+            <tr>
+               
+                <td>Ezza</td>
+                <td>22</td>
+                <td>A stylish hijabist who blends elegance and modesty perfectly.</td>
+            </tr>
+
+            <tr>
+                
+                <td>Farah</td>
+                <td>20</td>
+                <td>Soft and modest in public, but full of laughter around friends.</td>
+            </tr>
+
+            <tr>
+                
+                <td>Atikah</td>
+                <td>20</td>
+                <td>A straightforward person who always speaks honestly.</td>
+            </tr>
+
+            <tr>
+                
+                <td>Sarah</td>
+                <td>25</td>
+                <td>Always nurturing, always caring — the mother figure of the group.</td>
+            </tr>
+
+            <tr>
+                
+                <td>Mayang</td>
+                <td>23</td>
+                <td>The Pinoy/Pinay vibe who makes everyone feel welcome.</td>
+            </tr>
+
+             <tr>
+                
+                <td>Wardah</td>
+                <td>20</td>
+                <td>An unexpected connection that turned into a strong bond.</td>
+            </tr>
+
+            <tr>
+                
+                <td>Darin</td>
+                <td>20</td>
+                <td>A person I misjudged, but now I stick with them always.</td>
+            </tr>
+
+            <tr>
+                
+                <td>Noriko</td>
+                <td>20</td>
+                <td>Rarely in touch, but always comfortable when we meet again.</td>
+            </tr>
+
+        </table>
+
+        <!-- POLAROID PHOTO -->
+        <div class="friends-polaroid">
+
+            <img src="images/friends.jpeg" alt="My Friends">
+
+            <p>
+                Friends & Memories ❤
+            </p>
+
+        </div>
+
+    </div>
+
+
+<!-- FRIENDS VIDEO SECTION -->
+
+<div class="friends-video-section">
+
+    <h2>Penang Trip</h2>
+
+    <div class="macbook">
+
+        <div class="screen">
+
+            <div class="camera"></div>
+
+            <video controls>
+                <source src="video/trip.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+        <div class="base"></div>
+
+    </div>
+
+</div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 Myra's World | Recommended Browser: Google Chrome |
+Resolution: 1920×1080 | Last Updated: May 2026
+</p>
+
+</footer>
+
+<button id="topBtn" onclick="goTop()">▲</button>
+
+<script>
+function goTop(){
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+</script>
+
+
+<audio id="bgMusic" loop>
+  <source src="audio/bgmusic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const bgMusic = document.getElementById("bgMusic");
+function startMusic() {
+  bgMusic.volume = 0.4;
+
+  bgMusic.play().catch(() => {});
+
+  window.removeEventListener("scroll", startMusic);
+  window.removeEventListener("mousemove", startMusic);
+  window.removeEventListener("touchstart", startMusic);
+}
+
+window.addEventListener("scroll", startMusic, { once: true });
+window.addEventListener("mousemove", startMusic, { once: true });
+window.addEventListener("touchstart", startMusic, { once: true });
+
+document.addEventListener("play", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.pause();
+  }
+}, true);
+
+document.addEventListener("pause", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.play().catch(() => {});
+  }
+}, true);
+
+document.addEventListener("ended", function(e) {
+  if (e.target.tagName === "VIDEO") {
+    bgMusic.play().catch(() => {});
+  }
+}, true);
+
+</script>
+
+
+</body>
+</html>

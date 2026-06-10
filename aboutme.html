@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Me - Myra's World</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&family=Dancing+Script:wght@600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+
+  <div class="logo">
+    Myra's World
+  </div>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="aboutme.html">About Me</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="achievements.html">Achievements</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="friends.html">Friends</a></li>
+    <li><a href="hobbies.html">Hobbies</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+
+</nav>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about-section">
+
+  <div class="about-wrapper">
+
+    <!-- LEFT SIDE -->
+    <div class="about-left">
+
+      <h2>
+        ABOUT <br>
+        MYSELF
+      </h2>
+
+      <p>
+       Hello and welcome to Myra's World!<br>
+
+I am Umairah binti Shamsulnizam (myra), a Library Informatics student from Class 4C <br>
+me who enjoys learning new things, exploring digital knowledge, and expressing creativity through design.<br>
+This website is a collection of my experiences, achievements, interests, and memories.<br>
+
+“Learning never exhausts the mind.” — Leonardo da Vinci<br>
+
+Thank you for visiting my personal website. I hope you enjoy exploring my world!
+
+      </p>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="about-right">
+
+      <div class="photo-frame">
+
+        <img src="images/aboutme1.jpeg" alt="Aboutme">
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REACH ME SECTION -->
+
+<section class="reach-section" id="reach">
+    <div class="reach-container">
+
+```
+    <h2>Reach Me Here</h2>
+
+    <div class="contact-cards">
+
+        <!-- INSTAGRAM -->
+        <div class="contact-card">
+            <img src="images/instgram.png" alt="Instagram">
+            <h3>Instagram</h3>
+            <p>
+                <a href="https://instagram.com/devmyrazz" target="_blank">
+                    @devmyrazz
+                </a>
+            </p>
+        </div>
+
+ <!-- EMAIL -->
+        <div class="contact-card">
+            <img src="images/email.png" alt="Email">
+            <h3>Email</h3>
+            <p>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mairahlusmahs@gmail.com" target="_blank">
+                    mairahlusmahs@gmail.com
+                </a>
+            </p>
+        </div>
+
+        <!-- WHATSAPP -->
+        <div class="contact-card">
+            <img src="images/contact.png" alt="WhatsApp">
+            <h3>WhatsApp</h3>
+            <p>
+                <a href="https://wa.me/601111281480" target="_blank">
+                    +60 11-11281480
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <p>
+    © 2026 Myra's World | Recommended Browser: Google Chrome |
+    Resolution: 1920x1080 | Last Updated: May 2026
+  </p>
+
+</footer>
+ 
+<button id="topBtn" onclick="goTop()">▲</button>
+
+<script>
+function goTop(){
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+</script>
+
+
+<audio id="bgMusic" loop>
+  <source src="audio/bgmusic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const bgMusic = document.getElementById("bgMusic");
+
+function startMusic() {
+  bgMusic.volume = 0.4;
+
+  bgMusic.play().catch((err) => {
+    console.log("Autoplay blocked until interaction:", err);
+  });
+
+  // remove triggers after first successful attempt
+  window.removeEventListener("scroll", startMusic);
+  window.removeEventListener("mousemove", startMusic);
+  window.removeEventListener("touchstart", startMusic);
+}
+
+// trigger on any small user movement
+window.addEventListener("scroll", startMusic, { once: true });
+window.addEventListener("mousemove", startMusic, { once: true });
+window.addEventListener("touchstart", startMusic, { once: true });
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Education - Myra's World</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:wght@600&family=Dancing+Script:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<div class="logo">
+Myra's World
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="aboutme.html">About Me</a></li>
+<li><a href="education.html">Education</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+<li><a href="family.html">Family</a></li>
+<li><a href="friends.html">Friends</a></li>
+<li><a href="hobbies.html">Hobbies</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+</ul>
+
+</nav>
+
+<!-- TIMELINE -->
+
+<section class="education-section">
+
+<h1>My Education Journey</h1>
+
+<div class="timeline">
+
+<!-- PRIMARY SCHOOL -->
+
+<div class="timeline-item left">
+
+<div class="polaroid">
+<img src="images/primary.jpg" alt="Primary School">
+</div>
+
+<div class="timeline-content">
+
+<h2>2013 - 2018</h2>
+
+<h3>Primary School</h3>
+
+<p>
+Name: Sekolah Rendah Integrasi Tahfiz Ilmuwan (SRITI)<br>
+Address: B-09-1, Pusat Bandar Baru Bangi Phase 3, 43650 Bandar Baru Bangi, Selangor
+</p>
+
+</div>
+
+</div>
+
+<!-- SECONDARY SCHOOL -->
+
+<div class="timeline-item right">
+
+<div class="polaroid">
+<img src="images/high1.png" alt="Secondary School">
+</div>
+
+<div class="timeline-content">
+
+<h2>2019 - 2022</h2>
+
+<h3>High School</h3>
+
+<p>
+Name: International Institute of Higher Islamic Studies for Girls<br>
+Address: Lot 990, Jalan Haji Borhan, Kg Giching Hilir, 43900 Sepang, Selangor, Malaysia
+</p>
+
+</div>
+
+</div>
+
+<!-- SPM -->
+
+<div class="timeline-item left">
+
+<div class="polaroid">
+<img src="images/high2.png" alt="SPM School">
+</div>
+
+<div class="timeline-content">
+
+<h2>2023</h2>
+
+<h3>High School</h3>
+
+<p>
+Name: Sekolah Menengah Kebangsaan Bandar Behrang 2020<br>
+Address: Jln Wawasan Mesra, Bandar Behrang 2020, 35900 Tanjong Malim, Perak
+</p>
+
+</div>
+
+</div>
+
+<!-- CURRENT -->
+
+<div class="timeline-item right">
+
+<div class="polaroid">
+<img src="images/uitm.png" alt="UiTM">
+</div>
+
+<div class="timeline-content">
+
+<h2>2024 - Current</h2>
+
+<h3>UiTM</h3>
+
+<p>
+Name: Universiti Teknologi MARA Cawangan Kedah, Kampus Sungai Petani<br>
+Address: 08400 Merbok, Kedah Darul Aman, Malaysia<br>
+Currently pursuing my studies in Diploma in Library Informatics
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="education-quote">
+
+<p>
+"Education is the passport to the future, for tomorrow belongs to those who prepare for it today."
+</p>
+
+<span>— Malcolm X</span>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Myra's World | Recommended Browser: Google Chrome |
+Resolution: 1920x1080 | Last Updated: May 2026
+</p>
+
+</footer>
+
+<button id="topBtn" onclick="goTop()">▲</button>
+
+<script>
+function goTop(){
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+</script>
+
+
+<audio id="bgMusic" loop>
+  <source src="audio/bgmusic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const bgMusic = document.getElementById("bgMusic");
+
+function startMusic() {
+  bgMusic.volume = 0.4;
+
+  bgMusic.play().catch((err) => {
+    console.log("Autoplay blocked until interaction:", err);
+  });
+
+  // remove triggers after first successful attempt
+  window.removeEventListener("scroll", startMusic);
+  window.removeEventListener("mousemove", startMusic);
+  window.removeEventListener("touchstart", startMusic);
+}
+
+// trigger on any small user movement
+window.addEventListener("scroll", startMusic, { once: true });
+window.addEventListener("mousemove", startMusic, { once: true });
+window.addEventListener("touchstart", startMusic, { once: true });
+
+</script>
+
+
+</body>
+</html>

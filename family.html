@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Family - Myra's World</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:wght@600&family=Dancing+Script:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">Myra's World</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="friends.html">Friends</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+</nav>
+
+<!-- FAMILY SECTION -->
+<section class="family-section">
+
+    <h1>My Family</h1>
+
+<p class="family-quote">
+    The foundation of my values, dreams, and happiness.
+</p>
+
+  
+    <div class="family-container">
+
+        <!-- POLAROID PHOTO -->
+        <div class="polaroid">
+
+            <img src="images/family.jpeg" alt="My Family">
+
+            <p>
+                My Beloved Family ❤
+            </p>
+
+        </div>
+
+        <!-- FAMILY TABLE -->
+        <table class="family-table">
+
+            <tr>
+                <th colspan="5">Family Information</th>
+            </tr>
+
+            <tr>
+                <th>Name</th>
+                <th>Relationship</th>
+                <th>Age</th>
+                <th>Occupation</th>
+                <th>Description</th>
+            </tr>
+
+            <tr>
+                <td>Shamsulnizam bin Shaharuddin</td>
+                <td>Father</td>
+                <td>51</td>
+                <td>Engineer</td>
+                <td>A hardworking and responsible father who always supports our family.</td>
+            </tr>
+
+            <tr>
+                <td>Zaima binti Murat</td>
+                <td>Mother</td>
+                <td>48</td>
+                <td>Housewife (ex-nurse)</td>
+                <td>A loving and caring mother who inspires me every day.</td>
+            </tr>
+
+            <tr>
+                <td>Fatin binti Shamsulnizam</td>
+                <td>Sister</td>
+                <td>23</td>
+                <td>KPTM's Student</td>
+                <td>Friendly, cheerful, and a very extroverted person.</td>
+            </tr>
+
+
+             <tr>
+                <td>Nurhuda binti Shamsulnizam</td>
+                <td>Sister</td>
+                <td>19</td>
+                <td>UniKL's Student</td>
+                <td>Demure,chill and always there for me .</td>
+            </tr>
+             
+              <tr>
+                <td>Qurratul Aini binti Shamsulnizam</td>
+                <td>Sister</td>
+                <td>16</td>
+                <td>Student</td>
+                <td>The creative soul.</td>
+            </tr> 
+
+               <tr>
+                <td>Muhammad Saifuddin bin Shamsulnizam</td>
+                <td>brother</td>
+                <td>13</td>
+                <td>Student</td>
+                <td>The only boy in the family and the adventurous spirit</td>
+            </tr>
+
+               <tr>
+                <td>Fatimah Syakirah binti Shamsulnizam</td>
+                <td>Sister</td>
+                <td>8</td>
+                <td>Student</td>
+                <td>The ray of sunshine to the family.</td>
+            </tr>
+
+             <tr>
+                <td>Myra</td>
+                <td>Daughter</td>
+                <td>20</td>
+                <td>UiTM's Student</td>
+                <td>Passionate about learning, creativity, and web design.</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>
+© 2026 Myra's World | Recommended Browser: Google Chrome |
+Resolution: 1920×1080 | Last Updated: May 2026
+</p>
+
+</footer>
+
+
+<audio id="bgMusic" loop>
+  <source src="audio/bgmusic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const bgMusic = document.getElementById("bgMusic");
+
+function startMusic() {
+  bgMusic.volume = 0.4;
+
+  bgMusic.play().catch((err) => {
+    console.log("Autoplay blocked until interaction:", err);
+  });
+
+  // remove triggers after first successful attempt
+  window.removeEventListener("scroll", startMusic);
+  window.removeEventListener("mousemove", startMusic);
+  window.removeEventListener("touchstart", startMusic);
+}
+
+// trigger on any small user movement
+window.addEventListener("scroll", startMusic, { once: true });
+window.addEventListener("mousemove", startMusic, { once: true });
+window.addEventListener("touchstart", startMusic, { once: true });
+
+</script>
+
+</body>
+</html>
